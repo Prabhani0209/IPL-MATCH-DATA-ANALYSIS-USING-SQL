@@ -1,0 +1,11 @@
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
